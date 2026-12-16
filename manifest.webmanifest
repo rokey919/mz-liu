@@ -1,1 +1,1 @@
-{"name":"MZ 蝦米快打","short_name":"蝦米快打","start_url":"./","scope":"./","display":"standalone","background_color":"#07141c","theme_color":"#07141c","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{"name":"MZ 蝦米快打","short_name":"蝦米快打","start_url":"./","scope":"./","display":"standalone","background_color":"#07141c","theme_color":"#07141c","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
